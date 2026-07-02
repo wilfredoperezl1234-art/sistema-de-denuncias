@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(-45deg,#6a11cb,#2575fc,#00c9ff,#92fe9d);
+    background-size:400% 400%;
+    animation:fondo 12s ease infinite;
+}
+
+@keyframes fondo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+
+.card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,.3);
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+}
+
+
+h1,h2,h3,h4{
+    color:white;
+    text-align:center;
+    font-weight:700;
+    text-shadow:2px 2px 8px rgba(0,0,0,.3);
+}
+
+
+.form-control{
+    border:none;
+    border-radius:15px;
+    padding:14px;
+    background:rgba(255,255,255,.9);
+}
+
+.form-control:focus{
+    box-shadow:0 0 20px #00eaff;
+    border:none;
+}
+
+
+.btn-primary{
+    width:100%;
+    border:none;
+    border-radius:50px;
+    padding:14px;
+    font-size:18px;
+    font-weight:bold;
+    background:linear-gradient(45deg,#ff512f,#dd2476);
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(255,0,100,.7);
+}
+
+
+table{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+thead{
+    background:linear-gradient(45deg,#ff512f,#dd2476);
+    color:white;
+}
+
+
+.navbar{
+    background:rgba(0,0,0,.3)!important;
+    backdrop-filter:blur(10px);
+}
+
+.navbar-brand,
+.nav-link{
+    color:white!important;
+    font-weight:bold;
+}
+
+
+.fade{
+    animation:entrada .8s ease;
+}
+
+@keyframes entrada{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
